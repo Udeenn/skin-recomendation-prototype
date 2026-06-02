@@ -4,8 +4,9 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "build": "vite build",
-    "dev": "vite"
+    "build": "npx vite build",
+    "dev": "npx vite",
+    "postinstall": "chmod +x ./node_modules/.bin/vite || true"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
